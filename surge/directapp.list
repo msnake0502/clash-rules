@@ -19,6 +19,7 @@ PROCESS-NAME,HexHub Helper.app
 PROCESS-NAME,HexHub Helper (GPU).app
 PROCESS-NAME,HexHub Helper (Renderer).app
 PROCESS-NAME,hexhub-backend
+PROCESS-NAME,NewBeeBox.exe
 PROCESS-NAME,Tailscale
 PROCESS-NAME,Tailscale.exe
 PROCESS-NAME,tailscale-ipn.exe
