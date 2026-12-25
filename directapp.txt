@@ -21,6 +21,7 @@ payload:
   - PROCESS-NAME,HexHub Helper (Renderer)
   - PROCESS-NAME,hexhub-backend
   - PROCESS-NAME,NewBeeBox.exe
+  - PROCESS-NAME,Agent.exe
   - PROCESS-NAME,Tailscale
   - PROCESS-NAME,Tailscale.exe
   - PROCESS-NAME,tailscale-ipn.exe
