@@ -23,6 +23,8 @@ payload:
   - PROCESS-NAME,NewBeeBox.exe
   - PROCESS-NAME,Agent.exe
   - PROCESS-NAME,jxq1svne.exe
+  - PROCESS-NAME,Wow.exe
+  - PROCESS-NAME,battlenet.overlay.runtime.exe
   - PROCESS-NAME,Tailscale
   - PROCESS-NAME,Tailscale.exe
   - PROCESS-NAME,tailscale-ipn.exe
